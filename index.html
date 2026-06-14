@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAI ZHENGXIANG | Developer Portfolio</title>
+    <style>
+        :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --accent: #38bdf8; }
+        body { font-family: 'Inter', sans-serif; margin: 0; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+
+        /* 导航栏 */
+        nav { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); padding: 1.2rem; position: sticky; top: 0; text-align: center; border-bottom: 1px solid #334155; z-index: 1000; }
+        nav a { margin: 0 20px; text-decoration: none; color: #94a3b8; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: var(--accent); }
+
+        /* 头部 */
+        header { padding: 5rem 2rem; text-align: center; background: radial-gradient(circle at top, #1e293b, #0f172a); }
+        h1 { font-size: 3.5rem; margin-bottom: 0.5rem; background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        h2 { font-size: 2rem; margin-bottom: 2rem; color: var(--text); }
+        h3 { color: var(--accent); margin-top: 0; margin-bottom: 12px; }
+
+        /* 内容区 */
+        section { padding: 4rem 10%; }
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .card { background: var(--card); padding: 2rem; border-radius: 20px; border: 1px solid #334155; transition: 0.4s; }
+        .card:hover { border-color: var(--accent); transform: translateY(-10px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.3); }
+
+        .video-thumbnail { width: 100%; height: 180px; object-fit: cover; border-radius: 12px; cursor: pointer; border: 1px solid #334155; }
+        .btn { display: inline-block; padding: 10px 20px; background: var(--accent); color: #0f172a; text-decoration: none; border-radius: 8px; font-weight: 700; margin-top: 15px; font-size: 0.9rem; }
+        .lesson-text { color: #cbd5e1; margin-top: 12px; font-size: 0.95rem; }
+        .problem-statement { color: #a5b4fc; font-style: italic; margin: 8px 0; }
+
+        footer { text-align: center; padding: 4rem; color: #64748b; }
+    </style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#labs">Labs</a><a href="#projects">Projects</a></nav>
+
+<header>
+    <h1>CAI ZHENGXIANG</h1>
+    <p style="color: #94a3b8;"> A207380 FTSM | UKM</p>
+</header>
+
+<section id="home">
+    <div class="card" style="text-align: center;">
+        <h2>About Me</h2>
+        <p>Passionate about building scalable mobile experiences. <strong>SDG 12</strong> supporter for sustainable production.</p>
+    </div>
+</section>
+
+<section id="labs">
+    <h2>Technical Labs</h2>
+    <div class="grid-container">
+        <div class="card">
+            <h3>Lab 1: UI Development</h3>
+            <a href="https://youtu.be/uQe3zHIJLXI" target="_blank">
+                <img src="https://img.youtube.com/vi/uQe3zHIJLXI/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="lesson-text">Mastered the foundational concepts of declarative UI in Jetpack Compose. Learned how to create efficient, reusable components and manage layouts, which significantly accelerated my frontend development speed.</p>
+        </div>
+        <div class="card">
+            <h3>Lab 2: Interaction</h3>
+            <a href="https://youtu.be/PYsBq3xP1W4" target="_blank">
+                <img src="https://img.youtube.com/vi/PYsBq3xP1W4/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="lesson-text">Deepened my understanding of state management and event handling. Learned how to make UIs responsive to user inputs, a critical step toward creating interactive mobile experiences.</p>
+        </div>
+        <div class="card">
+            <h3>Lab 3: Material Design</h3>
+            <a href="https://youtu.be/fier1pHLg6k" target="_blank">
+                <img src="https://img.youtube.com/vi/fier1pHLg6k/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="lesson-text">Applied Material Design 3 guidelines to ensure a consistent and accessible UI. This experience taught me the importance of design systems in professional app development.</p>
+        </div>
+        <div class="card">
+            <h3>Lab 4: Navigation</h3>
+            <a href="https://youtu.be/Xo6NaSvdyHE" target="_blank">
+                <img src="https://img.youtube.com/vi/Xo6NaSvdyHE/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="lesson-text">Successfully implemented NavHost and routing patterns. Learned how to manage complex navigation backstacks and data passing between screens, which provided the backbone for multi-screen applications.</p>
+        </div>
+        <div class="card">
+            <h3>Lab 5: Room Database</h3>
+            <a href="https://youtu.be/lLEAQmFJcQ8" target="_blank">
+                <img src="https://img.youtube.com/vi/lLEAQmFJcQ8/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="lesson-text">Integrated the Room Persistence Library for robust local data handling. This lab was a turning point, allowing me to understand how to bridge volatile UI states with permanent database storage.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Capstone Projects</h2>
+    <div class="grid-container">
+        <div class="card">
+            <h3>Project 1: EcoSwap Core</h3>
+            <a href="https://youtu.be/GL4SQnrTfg4" target="_blank">
+                <img src="https://img.youtube.com/vi/GL4SQnrTfg4/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="problem-statement"><strong>Problem Statement:</strong> Addressing the lack of a centralized platform for students to swap pre-loved sneakers and items, reducing campus waste.</p>
+            <p class="lesson-text"><strong>Lessons Learned:</strong> Gained confidence in building end-to-end CRUD (Create, Read, Update, Delete) workflows. The challenge of debugging state synchronization across multiple screens was an invaluable lesson in architectural thinking.</p>
+            <a href="https://github.com/a207380-a11y/A207380-Project1" class="btn">GitHub Repository</a>
+        </div>
+        <div class="card">
+            <h3>Project 2: Advanced EcoSwap</h3>
+            <a href="https://youtu.be/wUQAaSq-TPo" target="_blank">
+                <img src="https://img.youtube.com/vi/wUQAaSq-TPo/0.jpg" class="video-thumbnail">
+            </a>
+            <p class="problem-statement"><strong>Problem Statement:</strong> Expanding the swap platform into a community-driven market with cloud scalability, real-time data access, and interactive hardware features.</p>
+            <p class="lesson-text"><strong>Lessons Learned:</strong> This was my most complex integration to date. Successfully combining CameraX for sensor input, Retrofit for external API data, and Firebase Firestore for cross-device cloud synchronization has significantly upgraded my ability to build professional-grade, scalable mobile applications.</p>
+            <a href="https://github.com/a207380-a11y/A207380-Project2" class="btn">GitHub Repository</a>
+        </div>
+    </div>
+</section>
+
+<footer><p>© 2026 CAI ZHENGXIANG | A207380</p></footer>
+</body>
+</html>
